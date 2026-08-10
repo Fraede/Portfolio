@@ -4,7 +4,7 @@ title: Fareed Dubiure - Curriculum Vitae
 permalink: /cv/
 ---
 ## Curriculum Vitae
-[Download my CV]({{ "/assets/Fareed_Dubiure_CV_2026.pdf" | relative_url }}){: class="btn-download"}
+[Download my CV]({{ "/assets/Fareed_Dubiure_CV.pdf" | relative_url }}){: class="btn-download"}
 
 **Email:** [ftd9@cornell.edu](mailto:netID@cornell.edu) | | | **Phone:** +1607 339 8539
 
