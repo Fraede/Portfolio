@@ -9,22 +9,22 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg-0:#12161A;
-    --bg-1:#1B2126;
-    --bg-2:#232A31;
-    --line:#2C343B;
-    --line-soft:#232A31;
-    --text-0:#E9E6DF;
-    --text-1:#A9B0B6;
-    --text-2:#6C757C;
-    --blood:#C8453F;
-    --blood-dim:#5B2A29;
-    --blood-glow:#E06A5A;
-    --dial:#2F97AC;
-    --dial-dim:#1F454C;
-    --dial-glow:#5CC4D6;
-    --amber:#E2A23B;
-    --good:#4F9E6E;
+    --bg-0:#F1F0E3;
+    --bg-1:#E8E6D5;
+    --bg-2:#DEDCC7;
+    --line:#C7C4AA;
+    --line-soft:#DAD8C2;
+    --text-0:#2B2E22;
+    --text-1:#5B5F4C;
+    --text-2:#82806A;
+    --blood:#B23B33;
+    --blood-dim:#F3DAD6;
+    --blood-glow:#B23B33;
+    --dial:#256E76;
+    --dial-dim:#DCEEEC;
+    --dial-glow:#256E76;
+    --amber:#A9691C;
+    --good:#4B7A48;
     --radius:10px;
   }
 
@@ -32,9 +32,7 @@
   html{scroll-behavior:smooth;}
   body{
     margin:0;
-    background:
-      radial-gradient(1200px 600px at 15% -10%, #1a2126 0%, transparent 60%),
-      var(--bg-0);
+    background: var(--bg-0);
     color:var(--text-0);
     font-family:'IBM Plex Sans', sans-serif;
     line-height:1.5;
@@ -165,13 +163,13 @@
     -webkit-appearance:none;
     width:15px;height:15px;border-radius:50%;
     background:var(--amber);
-    border:2px solid #16191c;
+    border:2px solid var(--bg-0);
     cursor:pointer;
     box-shadow:0 0 0 3px rgba(226,162,59,0.14);
   }
   input[type=range]::-moz-range-thumb{
     width:15px;height:15px;border-radius:50%;
-    background:var(--amber);border:2px solid #16191c;cursor:pointer;
+    background:var(--amber);border:2px solid var(--bg-0);cursor:pointer;
   }
 
   .seg-toggle{
@@ -639,8 +637,8 @@
       const idx = Math.round(t*N);
       const cb = res.Cb[idx];
       const cd = res.Cd[idx];
-      const bColor = lerpColor('#3A2422', '#E06A5A', cb);
-      const dColor = lerpColor('#1B3438', '#5CC4D6', cd);
+      const bColor = lerpColor('#F3DAD6', '#B23B33', cb);
+      const dColor = lerpColor('#DCEEEC', '#256E76', cd);
       bloodGrad += `<stop offset="${(t*100).toFixed(1)}%" stop-color="${bColor}"/>`;
       dialGrad += `<stop offset="${(t*100).toFixed(1)}%" stop-color="${dColor}"/>`;
     }
@@ -650,21 +648,21 @@
         <linearGradient id="bloodGrad" x1="0" y1="0" x2="1" y2="0">${bloodGrad}</linearGradient>
         <linearGradient id="dialGrad" x1="0" y1="0" x2="1" y2="0">${dialGrad}</linearGradient>
       </defs>
-      <rect x="${tubeX0}" y="${bloodY0}" width="${tubeW}" height="${bloodY1-bloodY0}" rx="8" fill="url(#bloodGrad)" stroke="#2C343B" stroke-width="1"/>
-      <rect x="${tubeX0}" y="${dialY0}" width="${tubeW}" height="${dialY1-dialY0}" rx="8" fill="url(#dialGrad)" stroke="#2C343B" stroke-width="1"/>
-      <g stroke="#2C343B" stroke-width="1" stroke-dasharray="3,4">
+      <rect x="${tubeX0}" y="${bloodY0}" width="${tubeW}" height="${bloodY1-bloodY0}" rx="8" fill="url(#bloodGrad)" stroke="#C7C4AA" stroke-width="1"/>
+      <rect x="${tubeX0}" y="${dialY0}" width="${tubeW}" height="${dialY1-dialY0}" rx="8" fill="url(#dialGrad)" stroke="#C7C4AA" stroke-width="1"/>
+      <g stroke="#C7C4AA" stroke-width="1" stroke-dasharray="3,4">
     `;
     for (let i=1;i<10;i++){
       const x = tubeX0 + tubeW*i/10;
       svg += `<line x1="${x}" y1="${membraneY-6}" x2="${x}" y2="${membraneY+6}"/>`;
     }
     svg += `</g>`;
-    svg += `<line x1="${tubeX0}" y1="${membraneY}" x2="${tubeX1}" y2="${membraneY}" stroke="#6C757C" stroke-width="1.5"/>`;
-    svg += `<text x="${tubeX0}" y="${membraneY-2}" font-size="9" fill="#6C757C" font-family="IBM Plex Mono, monospace">membrane</text>`;
+    svg += `<line x1="${tubeX0}" y1="${membraneY}" x2="${tubeX1}" y2="${membraneY}" stroke="#82806A" stroke-width="1.5"/>`;
+    svg += `<text x="${tubeX0}" y="${membraneY-2}" font-size="9" fill="#82806A" font-family="IBM Plex Mono, monospace">membrane</text>`;
 
     // arrows
-    svg += `<text x="${tubeX0+6}" y="${bloodY0-6}" font-size="11" fill="#E06A5A" font-family="IBM Plex Mono, monospace">→ Q_B blood</text>`;
-    svg += `<text x="${tubeX1-6}" y="${dialY1+16}" font-size="11" fill="#5CC4D6" font-family="IBM Plex Mono, monospace" text-anchor="end">Q_D dialysate ←</text>`;
+    svg += `<text x="${tubeX0+6}" y="${bloodY0-6}" font-size="11" fill="#B23B33" font-family="IBM Plex Mono, monospace">→ Q_B blood</text>`;
+    svg += `<text x="${tubeX1-6}" y="${dialY1+16}" font-size="11" fill="#256E76" font-family="IBM Plex Mono, monospace" text-anchor="end">Q_D dialysate ←</text>`;
 
     return svg;
   }
@@ -678,7 +676,7 @@
       const y = bloodY0 + (bloodY1-bloodY0)/2 + (i%2===0?-10:10);
       const idx = Math.round(t*N);
       const cb = currentResult ? currentResult.Cb[idx] : 1;
-      const col = lerpColor('#7A3230', '#F2907E', cb);
+      const col = lerpColor('#D68E85', '#8E2A23', cb);
       g += `<circle cx="${x.toFixed(1)}" cy="${y}" r="2.6" fill="${col}" opacity="0.9"/>`;
     }
     for (let i=0;i<dCount;i++){
@@ -687,7 +685,7 @@
       const y = dialY0 + (dialY1-dialY0)/2 + (i%2===0?-10:10);
       const idx = Math.round(t*N);
       const cd = currentResult ? currentResult.Cd[idx] : 0;
-      const col = lerpColor('#1F454C', '#9CE3F0', cd);
+      const col = lerpColor('#9CC9C9', '#1B565C', cd);
       g += `<circle cx="${x.toFixed(1)}" cy="${y}" r="2.6" fill="${col}" opacity="0.9"/>`;
     }
     g += '</g>';
@@ -721,18 +719,18 @@
     return d;
   }
   function renderProfile(res){
-    let svg = `<g stroke="#232A31" stroke-width="1">`;
+    let svg = `<g stroke="#D3D1BC" stroke-width="1">`;
     for (let i=0;i<=4;i++){
       const y = padT + (PH-padT-padB)*i/4;
       svg += `<line x1="${padL}" y1="${y.toFixed(1)}" x2="${PW-padR}" y2="${y.toFixed(1)}"/>`;
     }
     svg += `</g>`;
-    svg += `<text x="${padL-6}" y="${padT+4}" font-size="9" fill="#6C757C" text-anchor="end" font-family="IBM Plex Mono, monospace">C₀</text>`;
-    svg += `<text x="${padL-6}" y="${PH-padB+4}" font-size="9" fill="#6C757C" text-anchor="end" font-family="IBM Plex Mono, monospace">0</text>`;
-    svg += `<text x="${padL}" y="${PH-6}" font-size="10" fill="#6C757C" font-family="IBM Plex Mono, monospace">Blood inlet (z=0)</text>`;
-    svg += `<text x="${PW-padR}" y="${PH-6}" font-size="10" fill="#6C757C" text-anchor="end" font-family="IBM Plex Mono, monospace">Blood outlet (z=L)</text>`;
-    svg += `<path d="${pathFromArray(res.Cb)}" fill="none" stroke="#E06A5A" stroke-width="2.5"/>`;
-    svg += `<path d="${pathFromArray(res.Cd)}" fill="none" stroke="#5CC4D6" stroke-width="2.5"/>`;
+    svg += `<text x="${padL-6}" y="${padT+4}" font-size="9" fill="#82806A" text-anchor="end" font-family="IBM Plex Mono, monospace">C₀</text>`;
+    svg += `<text x="${padL-6}" y="${PH-padB+4}" font-size="9" fill="#82806A" text-anchor="end" font-family="IBM Plex Mono, monospace">0</text>`;
+    svg += `<text x="${padL}" y="${PH-6}" font-size="10" fill="#82806A" font-family="IBM Plex Mono, monospace">Blood inlet (z=0)</text>`;
+    svg += `<text x="${PW-padR}" y="${PH-6}" font-size="10" fill="#82806A" text-anchor="end" font-family="IBM Plex Mono, monospace">Blood outlet (z=L)</text>`;
+    svg += `<path d="${pathFromArray(res.Cb)}" fill="none" stroke="#B23B33" stroke-width="2.5"/>`;
+    svg += `<path d="${pathFromArray(res.Cd)}" fill="none" stroke="#256E76" stroke-width="2.5"/>`;
     profileSvg.innerHTML = svg;
   }
 
@@ -753,17 +751,17 @@
       const y = padT + h*(1 - pts[i]/maxC);
       d += (i===0?'M':'L') + x.toFixed(1) + ',' + y.toFixed(1) + ' ';
     }
-    let svg = `<g stroke="#232A31" stroke-width="1">`;
+    let svg = `<g stroke="#D3D1BC" stroke-width="1">`;
     for (let i=0;i<=4;i++){
       const y = padT + h*i/4;
       svg += `<line x1="${padL}" y1="${y.toFixed(1)}" x2="${PW-padR}" y2="${y.toFixed(1)}"/>`;
     }
     svg += `</g>`;
-    svg += `<text x="${padL-6}" y="${padT+4}" font-size="9" fill="#6C757C" text-anchor="end" font-family="IBM Plex Mono, monospace">${C0.toFixed(0)}</text>`;
-    svg += `<text x="${padL-6}" y="${PH-padB+4}" font-size="9" fill="#6C757C" text-anchor="end" font-family="IBM Plex Mono, monospace">0</text>`;
-    svg += `<text x="${padL}" y="${PH-6}" font-size="10" fill="#6C757C" font-family="IBM Plex Mono, monospace">t = 0</text>`;
-    svg += `<text x="${PW-padR}" y="${PH-6}" font-size="10" fill="#6C757C" text-anchor="end" font-family="IBM Plex Mono, monospace">t = ${durMin} min</text>`;
-    svg += `<path d="${d}" fill="none" stroke="#E2A23B" stroke-width="2.5"/>`;
+    svg += `<text x="${padL-6}" y="${padT+4}" font-size="9" fill="#82806A" text-anchor="end" font-family="IBM Plex Mono, monospace">${C0.toFixed(0)}</text>`;
+    svg += `<text x="${padL-6}" y="${PH-padB+4}" font-size="9" fill="#82806A" text-anchor="end" font-family="IBM Plex Mono, monospace">0</text>`;
+    svg += `<text x="${padL}" y="${PH-6}" font-size="10" fill="#82806A" font-family="IBM Plex Mono, monospace">t = 0</text>`;
+    svg += `<text x="${PW-padR}" y="${PH-6}" font-size="10" fill="#82806A" text-anchor="end" font-family="IBM Plex Mono, monospace">t = ${durMin} min</text>`;
+    svg += `<path d="${d}" fill="none" stroke="#A9691C" stroke-width="2.5"/>`;
     sessionSvg.innerHTML = svg;
     return pts[pts.length-1];
   }
