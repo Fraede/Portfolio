@@ -24,8 +24,8 @@
   --helix-rung: #6B5240;
   --radius: 10px;
   --mono: 'IBM Plex Mono', ui-monospace, monospace;
-  --font-body: 'IBM Plex Sans', -apple-system, sans-serif;
-  --font-heading: var(--font-body);
+  --font-body: 'Source Sans 3', -apple-system, 'Segoe UI', sans-serif;
+  --font-heading: 'Source Serif 4', Georgia, serif;
 }
 
 * { box-sizing: border-box; }
