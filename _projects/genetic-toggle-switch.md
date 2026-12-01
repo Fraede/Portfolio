@@ -3,6 +3,7 @@ layout: default
 title: "Genetic Toggle Switch Simulation"
 collection: projects
 permalink: /projects/genetic-toggle-switch/
+order: 4
 excerpt: "Modeling bistability in a synthetic gene circuit through ODE simulation, bifurcation analysis, and stochastic noise modeling."
 image: /assets/images/toggle-switch-project_phase_portrait.png
 ---

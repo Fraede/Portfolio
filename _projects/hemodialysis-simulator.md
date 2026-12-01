@@ -3,6 +3,7 @@ layout: default
 title: "Countercurrent Hemodialysis Exchange Simulator"
 collection: projects
 permalink: /projects/hemodialysis-simulator/
+order: 3
 excerpt: "An interactive countercurrent mass-transfer model of a hemodialyzer, from fiber-level solute exchange to full-session dialysis adequacy."
 image: /assets/images/hemodialysis-simulator-preview.png
 ---

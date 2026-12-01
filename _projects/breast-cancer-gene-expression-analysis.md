@@ -3,6 +3,7 @@ layout: default
 title: "Breast Cancer Gene Expression Analysis"
 collection: projects
 permalink: /projects/breast-cancer-gene-expression-analysis/
+order: 5
 excerpt: "Analysis of breast cancer gene expression data using bioinformatics and statistical methods."
 image: /assets/images/breast-cancer-project_volcano_plot.png
 ---

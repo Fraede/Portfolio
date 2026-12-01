@@ -3,6 +3,7 @@ layout: default
 title: "Paced-Breathing Respiratory Sinus Arrhythmia Study"
 collection: projects
 permalink: /projects/paced-breathing-rsa/
+order: 1
 excerpt: "A custom analog ECG circuit, a modified Pan-Tompkins detection pipeline, and a paired statistical analysis showing that paced breathing at 6 breaths/min drives a large, frequency-locked increase in heart rate variability."
 image: /assets/images/paced-breathing-rsa_circuit.png
 ---

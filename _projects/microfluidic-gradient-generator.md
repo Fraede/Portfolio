@@ -3,6 +3,7 @@ layout: default
 title: "Microfluidic Gradient Generator"
 collection: projects
 permalink: /projects/microfluidic-gradient-generator/
+order: 2
 excerpt: "Design, network modeling, and CFD simulation of a five-outlet microfluidic gradient generator, calibrated until its outlet concentrations matched the design targets."
 image: /assets/images/gradient-generator-project_scalar_recalibrated.png
 ---
