@@ -1,6 +1,6 @@
 > ⚠️ Due to occasional updates, this README file might be out of date with the latest instructions. Please refer to the [Original Repository README file](https://github.com/Cornell-MAE-UG/portfolio/blob/main/README.md) for up-to-date instructions.
 
-# Portfolio Instructions
+# Portfolio Instructions 
 
 This is a template for you to start building your professional portfolio. It is also part of your journey at MAE and will be reviewed, as needed, by your instructor and the Undergraduate Program Office.
 
