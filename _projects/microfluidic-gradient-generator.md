@@ -5,15 +5,15 @@ collection: projects
 permalink: /projects/microfluidic-gradient-generator/
 excerpt: "Design, network modeling, and CFD simulation of a five-outlet microfluidic gradient generator, calibrated until its outlet concentrations matched the design targets."
 image: /assets/images/gradient-generator-project_scalar_recalibrated.png
-order: 2
-domain: "Microfluidic Device Design"
+order: 3
+domain: "Microfluidics & Cell Culture Devices"
 date_label: "Dec 2026"
 featured: true
 result: "Calibrated the network model against CFD and redesigned the chip, cutting the largest outlet-concentration error from 0.028 to 0.005."
 role: "Independent project: design, modeling, CAD and simulation"
 tools: ["Autodesk Fusion (Python API)", "Autodesk CFD", "Python", "NumPy", "SciPy"]
 repo: "https://github.com/Fraede/microfluidic-gradient-generator"
-card: "Parametric CAD + CFD of a 5-outlet gradient chip; outlet error cut from 0.028 to 0.005."
+card: "CAD + CFD design of a chip that exposes cells to five drug concentrations at once; outlet error cut from 0.028 to 0.005."
 ---
 <script>
   window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] } };

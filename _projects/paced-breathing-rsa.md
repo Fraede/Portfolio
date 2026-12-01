@@ -5,10 +5,10 @@ collection: projects
 permalink: /projects/paced-breathing-rsa/
 excerpt: "A custom analog ECG circuit, a modified Pan-Tompkins detection pipeline, and a paired statistical analysis showing that paced breathing at 6 breaths/min drives a large, frequency-locked increase in heart rate variability."
 image: /assets/images/paced-breathing-rsa_circuit.png
-order: 1
+order: 4
 domain: "Bioinstrumentation"
 date_label: "Nov 2026"
-featured: true
+featured: false
 result: "Paced breathing at 6 breaths/min raised heart-rate power at 0.1 Hz about 35&times; over spontaneous breathing (n = 8, p &lt; 0.001, d<sub>z</sub> = 5.463)."
 role: "Designed and built the ECG front end, modified the QRS-detection pipeline, ran the statistics"
 team: "2 people (BME course final project)"

@@ -1,15 +1,15 @@
-/* Palette: cream + sage, with coral reserved for status/highlights */
+/* Palette: clinical off-white + deep teal, coral reserved for status highlights */
 :root {
-  --bg: #F4F5EC;
-  --sidebar-bg: #E9ECDB;
+  --bg: #F5F7F6;
+  --sidebar-bg: #E7EFED;
   --card-bg: #FFFFFF;
-  --border: #D8DBC5;
-  --text-primary: #1F2319;
-  --text-body: #3D4235;
-  --text-secondary: #5E6354;
-  --accent: #3B6D11;
-  --accent-dark: #27500A;
-  --accent-bg: #DCE6C7;
+  --border: #D2DEDB;
+  --text-primary: #152224;
+  --text-body: #33403F;
+  --text-secondary: #586665;
+  --accent: #0F6B6B;
+  --accent-dark: #0A4C4D;
+  --accent-bg: #D5E9E6;
   --coral: #D85A30;
   --coral-bg: #FAECE7;
   --radius: 10px;
@@ -142,7 +142,8 @@ a:hover { text-decoration: underline; }
   object-fit: cover; border: 3px solid var(--card-bg);
   box-shadow: 0 0 0 1px var(--border);
 }
-.hero-title { font-size: 32px !important; line-height: 1.22; margin: 0 0 14px !important; }
+.hero-title { font-size: 36px !important; line-height: 1.15; margin: 0 0 6px !important; }
+.hero-lede { font-size: 20px; font-weight: 500; color: var(--accent-dark); line-height: 1.4; margin-bottom: 14px !important; }
 .hero-sub { font-size: 16px; }
 .hero-seeking {
   display: inline-flex; align-items: center; gap: 10px;
@@ -166,7 +167,7 @@ a:hover { text-decoration: underline; }
   border-radius: var(--radius); overflow: hidden; color: inherit;
   transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
 }
-.project-card:hover { text-decoration: none; transform: translateY(-2px); border-color: var(--accent); box-shadow: 0 6px 18px rgba(39, 80, 10, .10); }
+.project-card:hover { text-decoration: none; transform: translateY(-2px); border-color: var(--accent); box-shadow: 0 6px 18px rgba(10, 76, 77, .12); }
 .card-thumb { background: #fff; border-bottom: 1px solid var(--border); height: 170px; display: flex; align-items: center; justify-content: center; padding: 10px; }
 .card-thumb img { max-width: 100%; max-height: 100%; object-fit: contain; }
 .card-body { padding: 14px 16px 16px; }
@@ -188,7 +189,7 @@ a:hover { text-decoration: underline; }
 
 /* ---------- Timeline ---------- */
 .timeline { border-left: 2px solid var(--accent-bg); margin-left: 6px; }
-.tl-item { display: grid; grid-template-columns: 110px 1fr; gap: 16px; padding: 0 0 18px 20px; position: relative; }
+.tl-item { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 0 0 18px 20px; position: relative; }
 .tl-item::before {
   content: ""; position: absolute; left: -7px; top: 8px;
   width: 12px; height: 12px; border-radius: 50%;

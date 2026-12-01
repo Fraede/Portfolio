@@ -5,10 +5,10 @@ collection: projects
 permalink: /projects/breast-cancer-gene-expression-analysis/
 excerpt: "Analysis of breast cancer gene expression data using bioinformatics and statistical methods."
 image: /assets/images/breast-cancer-project_volcano_plot.png
-order: 5
-domain: "Bioinformatics"
+order: 1
+domain: "Genomics & Bioinformatics"
 date_label: "Nov 2025"
-featured: false
+featured: true
 result: "664 of 22,283 probe sets significantly altered between normal tissue and DCIS; ACTA2 declined steadily across all four stages."
 role: "Independent project: analysis and written report"
 tools: ["Python", "pandas", "SciPy", "statsmodels", "matplotlib", "GEO microarray data"]
