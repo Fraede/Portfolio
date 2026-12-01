@@ -1,0 +1,42 @@
+---
+layout: default
+title: Projects
+permalink: /projects/
+---
+
+<div class="eyebrow">Portfolio</div>
+<h1 class="page-title">Projects</h1>
+<p class="page-intro">Each project page starts with a one-box summary (my role, tools, key result, code) followed by the full write-up with methods, results, and limitations.</p>
+
+{% assign projects = site.projects | sort: "order" %}
+<div class="filter-bar" role="group" aria-label="Filter projects">
+  <button class="filter active" data-filter="all">All</button>
+  {% assign domains = projects | map: "domain" | uniq %}
+  {% for d in domains %}<button class="filter" data-filter="{{ d | slugify }}">{{ d }}</button>{% endfor %}
+</div>
+
+<div class="card-grid">
+{% for project in projects %}
+  <a class="project-card" href="{{ project.url | relative_url }}" data-domain="{{ project.domain | slugify }}">
+    <div class="card-thumb"><img src="{{ project.image | relative_url }}" alt="{{ project.title }}"></div>
+    <div class="card-body">
+      <div class="card-domain">{{ project.domain }}{% if project.date_label %} &middot; {{ project.date_label }}{% endif %}</div>
+      <div class="card-title">{{ project.title }}</div>
+      <div class="card-text">{{ project.card }}</div>
+    </div>
+  </a>
+{% endfor %}
+</div>
+
+<script>
+document.querySelectorAll('.filter').forEach(function (b) {
+  b.addEventListener('click', function () {
+    document.querySelectorAll('.filter').forEach(function (x) { x.classList.remove('active'); });
+    b.classList.add('active');
+    var f = b.getAttribute('data-filter');
+    document.querySelectorAll('.project-card').forEach(function (c) {
+      c.style.display = (f === 'all' || c.getAttribute('data-domain') === f) ? '' : 'none';
+    });
+  });
+});
+</script>

@@ -1,10 +1,18 @@
 ---
-layout: default
+layout: project
 title: "Countercurrent Hemodialysis Exchange Simulator"
 collection: projects
 permalink: /projects/hemodialysis-simulator/
 excerpt: "An interactive countercurrent mass-transfer model of a hemodialyzer, from fiber-level solute exchange to full-session dialysis adequacy."
 image: /assets/images/hemodialysis-simulator-preview.png
+order: 3
+domain: "Physiological Modeling"
+featured: true
+result: "Live model shows countercurrent flow clearing roughly 30&ndash;35% more urea per pass than co-current; default session reaches Kt/V &asymp; 1.5."
+role: "Independent project: model, numerics and interactive web app"
+tools: ["JavaScript", "SVG", "Finite-difference shooting method", "Urea kinetics"]
+repo: "https://github.com/Fraede/hemodialysis-simulator"
+card: "Interactive hollow-fiber dialyzer model linked to Kt/V adequacy. Try it in the browser."
 ---
 ## Project Overview
 

@@ -1,10 +1,19 @@
 ---
-layout: default
+layout: project
 title: "Paced-Breathing Respiratory Sinus Arrhythmia Study"
 collection: projects
 permalink: /projects/paced-breathing-rsa/
 excerpt: "A custom analog ECG circuit, a modified Pan-Tompkins detection pipeline, and a paired statistical analysis showing that paced breathing at 6 breaths/min drives a large, frequency-locked increase in heart rate variability."
 image: /assets/images/paced-breathing-rsa_circuit.png
+order: 1
+domain: "Bioinstrumentation"
+date_label: "Nov 2026"
+featured: true
+result: "Paced breathing at 6 breaths/min raised heart-rate power at 0.1 Hz about 35&times; over spontaneous breathing (n = 8, p &lt; 0.001, d<sub>z</sub> = 5.463)."
+role: "Designed and built the ECG front end, modified the QRS-detection pipeline, ran the statistics"
+team: "2 people (BME course final project)"
+tools: ["INA / op-amp analog design", "AgCl electrodes", "DAQ", "MATLAB", "Python", "Welch PSD", "Paired statistics"]
+card: "Custom ECG circuit + HRV pipeline; 35&times; increase in RR power at 0.1 Hz (n = 8)."
 ---
 ## Project Overview
 
@@ -69,7 +78,7 @@ Pacing breathing at a fixed rate concentrates heart-rate variability at that exa
 | SDNN | 6 bpm &minus; Spontaneous | 0.260 | [0.144, 0.377] | 0.001 | 0.016 | 1.867 |
 | RR power @ 0.25 Hz | 15 bpm &minus; Spontaneous | 0.979 | [0.574, 1.385] | <0.001 | 0.008 | 2.020 |
 
-Every one of the seven primary comparisons I ran held up under both a paired t-test and a nonparametric Wilcoxon signed-rank test, with effect sizes well past the conventional "large" threshold (d<sub>z</sub> &ge; 0.8). RR power at 0.1 Hz increased by roughly 35.166&times; on average under 6 breaths/min pacing relative to spontaneous breathing, and the effect held in every one of the 8 participants individually &mdash; not just on average.
+Every primary comparison in the table above held up under both a paired t-test and a nonparametric Wilcoxon signed-rank test, with effect sizes well past the conventional "large" threshold (d<sub>z</sub> &ge; 0.8). RR power at 0.1 Hz increased by roughly 35.166&times; on average under 6 breaths/min pacing relative to spontaneous breathing, and the effect held in every one of the 8 participants individually &mdash; not just on average.
 
 ![Paired per-participant RSA power across conditions]({{ site.baseurl }}/assets/images/paced-breathing-rsa_paired.png)
 

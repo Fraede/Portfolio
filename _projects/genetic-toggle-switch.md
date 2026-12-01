@@ -1,10 +1,18 @@
 ---
-layout: default
+layout: project
 title: "Genetic Toggle Switch Simulation"
 collection: projects
 permalink: /projects/genetic-toggle-switch/
 excerpt: "Modeling bistability in a synthetic gene circuit through ODE simulation, bifurcation analysis, and stochastic noise modeling."
 image: /assets/images/toggle-switch-project_phase_portrait.png
+order: 4
+domain: "Systems & Synthetic Biology"
+featured: false
+result: "Found the cooperativity threshold where bistability appears (pitchfork bifurcation); in 60 noisy trials from the same start, noise alone split cells between the two fates."
+role: "Independent project"
+tools: ["Python", "NumPy", "SciPy", "Euler&ndash;Maruyama SDEs", "Bifurcation analysis"]
+repo: "https://github.com/Fraede/genetic-toggle-switch"
+card: "ODE, bifurcation and stochastic analysis of the Gardner&ndash;Cantor&ndash;Collins switch."
 ---
 ## Project Overview
 

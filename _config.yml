@@ -10,7 +10,10 @@ title                    : Fareed Dubiure
 title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : Fareed Dubiure
-description              : Fareed Dubiure - Projects and CV 
+description              : Biomedical engineering student at Cornell building bioinstrumentation, physiological models, and microfluidic devices.
+email                    : ftd9@cornell.edu
+linkedin                 : "https://www.linkedin.com/in/fareed-dubiure-885b04344"
+github                   : "https://github.com/Fraede"
 url                      : "https://fraede.github.io"
 baseurl                  : "/Portfolio"
 # Theme and Style
@@ -41,3 +44,5 @@ plugins:
 # from things like README.md containing unrelated Liquid-like text.
 exclude:
   - README.md
+  - Gemfile
+  - Gemfile.lock
